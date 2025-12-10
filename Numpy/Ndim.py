@@ -1,0 +1,13 @@
+import numpy as np
+a=np.array(42)
+b=np.array([1,2,3])
+c=np.array([[1,2,3]])
+d=np.array([[[1,2,3]]])
+e=np.array([[[1,2,3]]])
+f=np.array([[[1,2,3]]])
+print(a.ndim)
+print(b.ndim)
+print(c.ndim)
+print(d.ndim)
+print(e.ndim)
+print(f.ndim)

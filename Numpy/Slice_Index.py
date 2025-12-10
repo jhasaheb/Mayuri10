@@ -1,0 +1,22 @@
+import numpy as np
+a=np.arange(10)
+c=np.array([1,9,8,4,6,7,2,3,0,7])
+print(a)
+print(c)
+print()
+s=slice(2,7,2)
+b=a[2:7:2]
+print(a[s])
+print(b)
+print(a[5])
+print(c[5])
+print(a[3:])
+print(a[:4])
+print(a[-9:-6])
+print()
+d = np.array([[1,2,3],[3,4,5],[4,5,6]])
+print(d)
+print()
+print(d[1:])
+print(d[1:,1:2])
+

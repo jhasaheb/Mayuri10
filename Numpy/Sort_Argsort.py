@@ -1,0 +1,15 @@
+import numpy as np
+x=np.array([3,1,2])
+print("Our Array is: ")
+print(x)
+print()
+print("Applying Argsort() to x: ")
+y=np.argsort(x)
+print(y)
+print()
+print("Reconstruct original array in sorted")
+print(x[y])
+print()
+print("Reconstruct the Original in loop")
+for i in y:
+    print(x[i])

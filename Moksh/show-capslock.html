@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #demo{
+        color:red;
+        display: none;
+    }
+</style>
+<body>
+    <h3>Show Capslock</h3>
+    <form>
+        <table>
+            <tr>
+                <td>Enter the Words:</td>
+                <td><input type="text"id="input"></td>
+
+            </tr>
+        </table>
+    </form>
+    <p id="demo">capsole is on</p>
+
+<script>
+    var a=document.getElementById("input");
+    var b=document.getElementById("demo");
+    a.addEventlistener<"keyup",function(e){
+        e.preventDefault();
+    }
+    if(e.getModifierstate("capslock")){
+        b.style.display="block";
+
+    }
+    else{
+        b.style.display="none";
+    }
+};
+</script>
+</body>
+
+</html>

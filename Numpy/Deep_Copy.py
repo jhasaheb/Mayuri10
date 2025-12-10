@@ -1,0 +1,18 @@
+import numpy as np
+a=np.arange(6)
+print("Our array is: ")
+print(a)
+print()
+print("create a deep copy of a")
+b=a.copy()
+print("Array is b is: ")
+print(b)
+print()
+print("Can be we write b is a: ")
+print(b is a)
+print("Change shape of b: ")
+b.shape=2,3
+print(b)
+print()
+print("a still remain")
+print(a)

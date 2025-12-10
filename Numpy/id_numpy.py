@@ -1,0 +1,21 @@
+import numpy as np
+a=np.arange(6)
+print("Our array is: ")
+print(a)
+print()
+print("Applying id() function: ")
+print(id(a))
+print()
+print("a is assing to b")
+b=a
+print(b)
+print()
+print("b has same id")
+print(id(b))
+print()
+print("Change shape of b: ")
+b.shape=3,2
+print(b)
+print()
+print("a also get change")
+print(a)
